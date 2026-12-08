@@ -1,0 +1,38 @@
+.product-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+  padding-bottom: 60px;
+}
+
+.product-list-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 70px 20px;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.product-list-empty i {
+  font-size: 2rem;
+  color: var(--color-primary);
+}
+
+/* Responsividade Mobile */
+@media (max-width: 600px) {
+  .product-list-grid {
+    /* Exibe 2 colunas no celular para melhor aproveitamento da tela */
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding-bottom: 40px;
+  }
+}
+
+@media (max-width: 380px) {
+  .product-list-grid {
+    /* Em telas muito pequenas (ex: iPhone SE), fica 1 coluna inteira */
+    grid-template-columns: 1fr;
+  }
+}

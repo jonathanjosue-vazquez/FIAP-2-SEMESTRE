@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "name": "Camiseta de Algodão Orgânico",
+    "category": "Roupas e Acessórios",
+    "price": 89.9,
+    "description": "Camiseta unissex feita 100% com algodão orgânico certificado, tingimento natural e corte confortável.",
+    "image": "/data/imagens/camisaalgodao.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Bolsa de Fibra de Juta",
+    "category": "Roupas e Acessórios",
+    "price": 129.9,
+    "description": "Bolsa artesanal tecida em fibra de juta, resistente e biodegradável, ideal para o dia a dia.",
+    "image": "/data/imagens/bolsajuta.webp"
+  },
+  {
+    "id": 3,
+    "name": "Tênis Vegano Reciclado",
+    "category": "Roupas e Acessórios",
+    "price": 249.9,
+    "description": "Tênis confeccionado com garrafas PET recicladas e materiais livres de origem animal.",
+    "image": "/data/imagens/tenis.webp"
+  },
+  {
+    "id": 4,
+    "name": "Óculos de Sol com Armação de Bambu",
+    "category": "Roupas e Acessórios",
+    "price": 159.9,
+    "description": "Armação leve e resistente feita de bambu de reflorestamento, com lentes com proteção UV400.",
+    "image": "/data/imagens/oculos.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Sabonete Artesanal de Aveia",
+    "category": "Beleza e Cuidados Pessoais",
+    "price": 24.9,
+    "description": "Sabonete natural saponificado a frio, com aveia e óleos vegetais, sem parabenos.",
+    "image": "/data/imagens/sabonete.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Shampoo Sólido Vegano",
+    "category": "Beleza e Cuidados Pessoais",
+    "price": 39.9,
+    "description": "Shampoo em barra livre de plástico, formulado com ingredientes vegetais e sem sulfatos agressivos.",
+    "image": "/data/imagens/shampoo.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Escova de Dente de Bambu",
+    "category": "Beleza e Cuidados Pessoais",
+    "price": 14.9,
+    "description": "Escova com cabo 100% biodegradável em bambu e cerdas macias livres de BPA.",
+    "image": "/data/imagens/escova.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Kit Cuidados Faciais Naturais",
+    "category": "Beleza e Cuidados Pessoais",
+    "price": 99.9,
+    "description": "Kit com sabonete facial, tônico e hidratante formulados com extratos botânicos.",
+    "image": "/data/imagens/kit.webp"
+  },
+  {
+    "id": 9,
+    "name": "Jogo de Panos de Prato de Algodão",
+    "category": "Casa Sustentável",
+    "price": 44.9,
+    "description": "Conjunto de 4 panos de prato em algodão cru, absorventes e reutilizáveis, substituindo papel toalha.",
+    "image": "/data/imagens/pano.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Composteira Doméstica Compacta",
+    "category": "Casa Sustentável",
+    "price": 219.9,
+    "description": "Composteira compacta para transformar resíduos orgânicos em adubo dentro de casa, sem cheiro.",
+    "image": "/data/imagens/composteira.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Escova de Limpeza de Coco",
+    "category": "Casa Sustentável",
+    "price": 19.9,
+    "description": "Escova de limpeza multiuso feita de fibra de coco e cabo de madeira reflorestada.",
+    "image": "/data/imagens/escovacoco.webp"
+  },
+  {
+    "id": 12,
+    "name": "Kit Potes de Vidro Reutilizáveis",
+    "category": "Casa Sustentável",
+    "price": 79.9,
+    "description": "Conjunto com 3 potes de vidro com tampa de bambu, ideais para armazenar alimentos sem plástico.",
+    "image": "/data/imagens/potedevidro.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Carregador Solar Portátil",
+    "category": "Tecnologia Verde",
+    "price": 189.9,
+    "description": "Carregador portátil com painel solar dobrável, ideal para recarregar dispositivos ao ar livre.",
+    "image": "/data/imagens/carregadorsolar.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Luminária LED de Energia Solar",
+    "category": "Tecnologia Verde",
+    "price": 129.9,
+    "description": "Luminária externa com painel solar integrado e sensor de luminosidade automático.",
+    "image": "/data/imagens/luminaria.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Power Bank de Bambu",
+    "category": "Tecnologia Verde",
+    "price": 149.9,
+    "description": "Bateria portátil com carcaça de bambu e componentes internos de baixo impacto ambiental.",
+    "image": "/data/imagens/powerbank.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Regador Inteligente com Sensor",
+    "category": "Tecnologia Verde",
+    "price": 99.9,
+    "description": "Regador com sensor de umidade do solo que indica o momento ideal para regar as plantas.",
+    "image": "/data/imagens/regador.jpg"
+  }
+]
